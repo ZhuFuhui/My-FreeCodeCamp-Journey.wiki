@@ -13,3 +13,4 @@ Bootstrap uses a responsive 12-column grid sys. Most of Bootstrap's classes can 
 The col width depends on the user's screen width. In `col-xs-*` and `col-md-*`, `xs` means extra small suitble for a phone screen, `md` means medium, and `*` means the num of cols the element use.  
   
 `<div class="col-xs-4"><button class="btn btn-block btn-info>Info</button></div>` creates a button which occupies 4 cols.
+## 
