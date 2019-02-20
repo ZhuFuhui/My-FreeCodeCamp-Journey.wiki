@@ -1,4 +1,4 @@
-# Front end library - jQuery
+# Front end library: jQuery
 
 ## Content
 
