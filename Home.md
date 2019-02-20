@@ -1,4 +1,4 @@
-# My-Freecodecamp-journey
+# My-Freecodecamp-Journey
 
 ## Welcome
 
