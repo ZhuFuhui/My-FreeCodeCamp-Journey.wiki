@@ -1,4 +1,4 @@
-# Front end library - Bootstrap
+# Front end library: Bootstrap
 
 ## Content
 <!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
